@@ -1,0 +1,23 @@
+JAVA
+1. Given an array of integers, sort the array using Merge Sort.
+Example:
+Input:
+arr = [38, 27, 43, 3, 9, 82, 10]
+Output:
+[3, 9, 10, 27, 38, 43, 82]
+
+2. Given an array of integers, reverse the array without using another array.
+Example:
+Input:
+arr = [1, 2, 3, 4, 5]
+Output:
+[5, 4, 3, 2, 1]
+Constraint:
+Use Two Pointer Approach
+Space Complexity: O(1)
+
+MySQL
+1. Show employees whose commission exceeds their salary.
+
+PLSQL
+1. Create procedure to compare current and previous salary trends. To maintain Salary History Table
