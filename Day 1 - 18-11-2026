@@ -1,0 +1,26 @@
+Java
+1. Given an unsorted array of integers, sort the array in ascending order using the Bubble Sort algorithm.
+Example:
+Input:
+arr = [5, 3, 8, 4, 2]
+Output:
+[2, 3, 4, 5, 8]
+Constraint:
+Use Bubble Sort
+Do not use built-in sort methods
+
+2. Given a sorted array of integers and a target value, find the index of the target element.
+If the target element is not present, return -1.
+Example:
+Input:
+arr = [10, 20, 30, 40, 50, 60]
+target = 40
+Output:
+3
+Constraint:
+Array is sorted
+Use Binary Search
+Time Complexity: O(log n)
+
+MySQL
+1. Display the highest-paid employee from each department.
