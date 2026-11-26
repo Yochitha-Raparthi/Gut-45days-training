@@ -1,0 +1,23 @@
+Java
+1. Given an array of integers, sort the array using Quick Sort.
+Example:
+Input:
+arr = [10, 7, 8, 9, 1, 5]
+Output:
+[1, 5, 7, 8, 9, 10]
+
+2. Given an array, move all zeros to the end while maintaining the order of non-zero elements.
+Example:
+Input:
+arr = [0, 1, 0, 3, 12]
+Output:
+[1, 3, 12, 0, 0]
+Constraint:
+In-place solution preferred
+Time Complexity: O(n)
+
+MySQL
+1. Display the employee who receives the Nth highest salary.
+
+PLSQL
+1. Create function to return salary percentile
