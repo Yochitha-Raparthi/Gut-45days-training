@@ -1,0 +1,30 @@
+JAVA
+Story: A shopping application stores product prices in sorted order. Multiple products may have the same price. Find the first and last positions of a particular price.
+
+Problem statement: Given a sorted array containing duplicates and a target, return the first and last indexes of the target. If it doesn't exist, return [-1, -1]
+Test Case 1:
+Input:
+arr = [5, 7, 7, 8, 8, 10]
+target = 8
+Output:[3, 4]
+Test Case 2:
+Input:
+arr = [5, 7, 7, 8, 8, 10]
+target = 6
+Output: [-1, -1]
+2. Given a non-negative integer x, return the square root of x rounded down to the nearest integer. The returned integer should be non-negative as well.
+Test case 1:
+Input:
+x = 8
+Output:
+2
+Test case 2:
+Input:
+x = 25
+
+Output:
+5
+
+SQL
+https://leetcode.com/problems/customers-who-never-order/description/
+https://leetcode.com/problems/nth-highest-salary/description/
