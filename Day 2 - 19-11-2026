@@ -1,0 +1,24 @@
+JAVA
+1. Given an unsorted array of integers, sort the array in ascending order using the Selection Sort algorithm.
+Example:
+Input:
+arr = [64, 25, 12, 22, 11]
+Output:
+[11, 12, 22, 25, 64]
+Constraint:
+Use Selection Sort
+Do not use Collections.sort() or Arrays.sort()
+
+2. Given an array of integers, find the second largest element.
+Example:
+Input:
+arr = [12, 45, 67, 23, 89, 54]
+Output:
+67
+Constraint:
+Do not sort the array
+Time Complexity: O(n)
+
+MySQL
+1. Display employees in the custom order of job roles.
+2. Retrieve employees whose salary exceeds the company average salary.
