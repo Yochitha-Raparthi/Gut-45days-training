@@ -1,0 +1,21 @@
+JAVA
+1. Given an array of integers, sort the array using Insertion Sort.
+Example:
+Input:
+arr = [12, 11, 13, 5, 6]
+Output:
+[5, 6, 11, 12, 13]
+
+2. Given an array of integers, find the third largest distinct element.
+Example:
+Input:
+arr = [10, 20, 4, 45, 99]
+Output:
+20
+Constraint:
+Do not sort the array
+Time Complexity: O(n)
+
+MySQL
+1. List employees earning more than their managers.
+2. Display Employees Whose Salary Rank is Between 3 and 5
