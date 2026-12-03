@@ -1,0 +1,26 @@
+*Day - 11*
+
+*Java*
+1. Find all occurrences of a pattern in a text.
+Example:
+Input:
+text = "AABAACAADAABAABA"
+pattern = "AABA"
+Output:
+[0,9,12]
+
+2. Find the smallest substring containing all distinct characters of the string.
+Example:
+Input:
+str = "aabcbcdbca"
+Output:
+dbca
+Constraint:
+Sliding Window
+
+
+*PLSQL*
+3. Create procedure to transfer employees between departments with rollback handling
+
+4. Create trigger to maintain salary history automatically
+
