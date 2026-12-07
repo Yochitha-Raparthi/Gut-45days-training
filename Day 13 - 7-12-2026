@@ -1,0 +1,23 @@
+Day - 13
+*Java*
+1. Given a string, find the frequency of every character.
+Example:
+Input:
+str = "banana"
+Output:
+b = 1
+a = 3
+n = 2
+
+
+2. Given a string, remove duplicate characters while maintaining order.
+Example:
+Input:
+str = "programming"
+Output:
+progamin
+
+*PLSQL*
+3. Create procedure to generate department-wise payroll reports
+
+4. Generate a department-wise employee count report.
