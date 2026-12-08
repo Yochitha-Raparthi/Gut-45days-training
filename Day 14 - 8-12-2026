@@ -1,0 +1,28 @@
+*Day - 14*
+
+*JAVA*
+1. Given a string, find the first character that appears only once.
+Example:
+Input:
+str = "VcubeJava"
+Output:
+V
+
+2. Given a string, find the first repeating character.
+Example:
+Input:
+str = "programming"
+Output:
+r
+Constraint:
+Time Complexity: O(n)
+
+*PLSQL*
+1. Create procedure to detect duplicate employee records
+
+2. Create trigger preventing DELETE operations on weekends
+
+*JavaScript*
+1. Write a JavaScript program to swap two numbers.
+Input: a = 5, b = 10
+ Output: a = 10, b = 5
