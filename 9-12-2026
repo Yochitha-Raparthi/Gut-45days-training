@@ -1,0 +1,27 @@
+*Day - 15*
+
+*JAVA*
+1. Given two strings, determine whether they are anagrams.
+Example:
+Input:
+str1 = "listen"
+str2 = "silent"
+Output:
+true
+Constraint:
+Ignore character order
+
+2. Given a string and a character, count its occurrences.
+Example:
+Input:
+str = "banana"
+ch = 'a'
+Output:
+3
+Constraint:
+Time Complexity: O(n)
+
+*PLSQL*
+1. Create procedure to auto-correct invalid salary grades
+2. Create trigger to prevent duplicate employee names
+
