@@ -1,0 +1,28 @@
+*Day - 16*
+
+*Java*
+
+1. Given a sentence, find the longest word.
+Example:
+Input:
+str = "In Vcube, Java is simple"
+Output:
+simple
+Constraint:
+Ignore punctuation & Symbols
+
+2. Count substrings having equal consecutive 0s and 1s. All 0s are grouped together and all 1s are grouped together 
+Example:
+Input:
+00110011
+Output:
+6
+*MySQL*
+1. Find values where the first character is a letter and the second character is a digit
+*PLSQL*
+1. Create a procedure to generate monthly employee analytics.
+
+*Javascript*
+1. Write a JavaScript program to reverse a string.
+Input: hello
+Output: olleh
