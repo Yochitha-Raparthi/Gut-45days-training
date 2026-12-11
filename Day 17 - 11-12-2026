@@ -1,0 +1,28 @@
+*JAVA*
+1. Given a sentence, reverse every word while keeping word positions unchanged.
+Example:
+Input:
+str = "Java Full Stack"
+Output:
+avaJ lluF kcatS
+Constraint:
+Preserve spaces
+
+*JAVA*
+2. Given a sentence, reverse the order of words.
+Example:
+Input:
+str = "Java Full Stack"
+Output:
+Stack Full Java
+Constraint:
+Remove extra spaces
+
+PLSQL
+3. Create function to return salary percentile
+
+MySQL
+4. Find values ending with a vowel. 
+
+Input: madam
+Output: Palindrome
