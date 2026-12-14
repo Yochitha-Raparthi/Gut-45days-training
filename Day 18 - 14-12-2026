@@ -1,0 +1,27 @@
+ *Java* 
+1. Add two binary strings.
+Example:
+Input:
+a = "11"
+b = "1"
+Output:
+100
+
+2. Given a string, determine whether it contains only numeric digits.
+Example:
+Input:
+str = "12345"
+Output:
+true
+Constraint:
+Do not use parsing methods
+
+ *MySQL* 
+1. Identify duplicate job roles within departments.
+
+2. Find employees whose salary rank is less than 5. 
+
+ *Javascript* 
+1. Write a JavaScript program to check whether a number is an Armstrong number.
+Input: 153
+ Output: Armstrong Number
