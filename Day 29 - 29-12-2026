@@ -1,0 +1,28 @@
+*Day-29*
+
+*Java*
+
+1. Write a Java program to check whether the given parentheses string is balanced or not using Stack.
+       Follow the operations below:
+       • Read a string containing (), {}, [] brackets
+       • Push opening brackets into the Stack
+       • Pop elements when matching closing brackets are found
+       • If all brackets are matched correctly, print true
+       • Otherwise, print false
+       Input:
+        {}()
+        ({()})
+        {}(
+        []
+       Output:
+      true
+      true
+     false
+     true
+
+2. Given a string, find the length of the longest substring without repeating characters.
+        Input: "abcabcbb"
+        Output: length of longest substring : 3 ("abc")
+*SQL*
+3. Find managers who manage employees from multiple departments. 
+
