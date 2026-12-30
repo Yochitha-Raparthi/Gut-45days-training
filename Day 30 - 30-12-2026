@@ -1,0 +1,32 @@
+*Day-30*
+
+*Java*
+1. Given a string, find the character that occurs most frequently. Solve this problem using Java Stream APIs only. 
+        Input: "programming" 
+       Output: g
+       Explanation:
+       Character frequencies:
+       p -> 1
+       r -> 2
+       o -> 1
+       g -> 2
+       a -> 1
+       m -> 2
+       i  -> 1
+       n -> 1
+      The highest frequency is 2. 
+
+2. Given a list of integers, find the second largest unique number. Using Java Stream APIs only.
+        Input: [10, 20, 30, 40, 50, 50, 40] 
+        Output: 40
+*Pattern*
+3. Print The Right Angle triangle Pattern 
+        1
+        2 6 
+        3 7 10
+        4 8  11 13
+        5 9  12 14  15
+
+*MYSQL*
+4. Generate a department-wise employee count report.
+
